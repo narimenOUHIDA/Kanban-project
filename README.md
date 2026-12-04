@@ -47,7 +47,6 @@ Le client est développé avec **Svelte** et utilise **Vite** comme outil de bui
 
 - **`api/`** : Contient le code backend (API).
 - **`client/`** : Contient le code frontend (interface utilisateur).
-- **`énoncés/`** : Contient les exercices quotidiens à réaliser.
 
 ---
 
@@ -58,36 +57,3 @@ Le client est développé avec **Svelte** et utilise **Vite** comme outil de bui
 - **Node.js** (version 16 ou supérieure)
 - **PostgreSQL** (base de données)
 
-### Étapes
-
-1. **Cloner le dépôt**
-
-2. **Configurer les variables d'environnement**
-
-- Backend : Copier le fichier `.env.example` dans `api/.env` et configurer les valeurs (notamment PG_URL pour la base de données PostgreSQL).
-
-- Frontend : Copier le fichier `.env.example` dans `client/.env` et configurer l'URL de l'API (`VITE_API_URL`).
-
-3. **Installer les dépendances et lancer les projets**
-
-- Backend
-
-```sh
-cd api
-npm install
-npm run db:create
-npm run db:seed
-npm run dev
-```
-
-- Frontend
-
-```sh
-cd client
-npm install
-npm run dev
-```
-
-## 📚 Exercices quotidiens
-
-Les exercices à réaliser sont disponibles dans le dossier [énoncés](./énoncés/). Chaque fichier (`e01.md`, `e02.md`, etc.) contient des consignes détaillées pour implémenter des fonctionnalités spécifiques ou résoudre des problèmes.
